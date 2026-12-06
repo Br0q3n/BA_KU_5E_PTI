@@ -1,0 +1,11 @@
+Imię i nazwisko: Bartłomiej Kubacki 
+
+Klasa: 5e  
+
+Data: 06.12.2026  
+
+System operacyjny: Windows 11  
+
+Środowisko programistyczne: Visual Studio  
+
+Język programowania: C#  
